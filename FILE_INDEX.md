@@ -8,6 +8,8 @@
 
 ## Discussions
 
+- [Discussions/Hobbes-and-Gauthier/霍布斯与Gauthier1967_发言稿.md](Discussions/Hobbes-and-Gauthier/霍布斯与Gauthier1967_发言稿.md)
+- [Discussions/Hobbes-and-Gauthier/霍布斯与Gauthier1967_原文参考.md](Discussions/Hobbes-and-Gauthier/霍布斯与Gauthier1967_原文参考.md)
 - [Discussions/Descartes-and-Mind/Jackson1982_译文与论证梳理.md](Discussions/Descartes-and-Mind/Jackson1982_译文与论证梳理.md)
 - [Discussions/Descartes-and-Mind/material.md](Discussions/Descartes-and-Mind/material.md)
 - [Discussions/Descartes-and-Mind/material.pdf](Discussions/Descartes-and-Mind/material.pdf)

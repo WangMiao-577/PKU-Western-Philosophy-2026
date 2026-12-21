@@ -846,6 +846,97 @@ body,
 }
 .reveal .badge { white-space: nowrap; }
 
+/* Slide with Right Visual Aside (Slide 03) */
+.slide-body-with-aside {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 292px;
+  gap: 20px;
+  align-items: stretch;
+}
+
+.slide-body-with-aside .grid-2-asymmetric {
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 16px;
+}
+
+.slide-body-with-aside .passage {
+  padding: 10px 16px 12px;
+}
+
+.slide-body-with-aside .passage blockquote {
+  font-size: 18px;
+  line-height: 1.32;
+}
+
+.slide-body-with-aside .passage p {
+  font-size: 16.5px;
+  line-height: 1.4;
+}
+
+.slide-body-with-aside .card {
+  padding: 14px 18px;
+}
+
+.slide-body-with-aside ul.clean-list {
+  gap: 8px;
+}
+
+.slide-body-with-aside ul.clean-list.compact li {
+  font-size: 17px;
+  line-height: 1.42;
+}
+
+.slide-body-with-aside .qa-stack {
+  height: 100%;
+}
+
+.slide-body-with-aside .qa-box {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 14px 16px;
+}
+
+.slide-body-with-aside .qa-question {
+  font-size: 18.5px;
+}
+
+.slide-body-with-aside .qa-answer {
+  font-size: 16.5px;
+  line-height: 1.45;
+}
+
+.media-aside-card {
+  margin: 0;
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  border-radius: 8px;
+  box-shadow: var(--card-shadow);
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.media-aside-card img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 430px;
+  object-fit: contain;
+  border-radius: 4px;
+}
+
+.media-aside-card figcaption {
+  font-size: 14.5px;
+  line-height: 1.4;
+  color: var(--text-muted);
+  text-align: center;
+}
+
 /* A continuous, readable document on narrow portrait screens and without JS. */
 html.reading, .reading body, .reading .reveal, .reading .reveal .slides {
   position: static;
@@ -891,9 +982,12 @@ html.reading, .reading body, .reading .reveal, .reading .reveal .slides {
 .reading .hume-quote-box { padding: 16px; }
 .reading .hume-quote-en { font-size: 21px; }
 .reading .reveal .hume-quote-sub { font-size: 18px; }
-.reading :is(.grid-2, .grid-2-asymmetric, .grid-2-right-wide, .scope-grid, .ref-grid) {
+.reading :is(.grid-2, .grid-2-asymmetric, .grid-2-right-wide, .scope-grid, .ref-grid, .slide-body-with-aside) {
   grid-template-columns: minmax(0, 1fr);
   gap: 16px;
+}
+.reading .media-aside-card img {
+  max-width: 260px;
 }
 .reading .cover-roadmap { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
 .reading .reveal .roadmap-item { padding: 12px; }
